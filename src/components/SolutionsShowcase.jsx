@@ -56,7 +56,7 @@ function navigate(href, e) {
 
 export default function SolutionsShowcase() {
   return (
-    <div className="mt-28">
+    <div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {solutions.map((s) => (
           <a

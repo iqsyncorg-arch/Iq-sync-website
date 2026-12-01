@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import Logo from './Logo';
-import { Menu, X, ChevronDown, GraduationCap, HeartPulse, Sparkles, BookOpen } from 'lucide-react';
+import iqLogo from '../assets/iqlogo.png';
+import { Menu, X, ChevronDown, HeartPulse, Sparkles, BookOpen } from 'lucide-react';
 
 function navigate(href, e) {
   if (!href.startsWith('/')) return;
@@ -70,7 +70,11 @@ export default function Navbar() {
           className="flex items-center"
           onClick={(e) => navigate('/', e)}
         >
-          <Logo size="medium" variant="light" />
+          <img
+            src={iqLogo}
+            alt="IQ Sync Logo"
+            className="h-10 sm:h-11 w-auto object-contain select-none transition-transform duration-300 hover:scale-[1.02]"
+          />
         </a>
 
         {/* Desktop Links */}

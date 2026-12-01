@@ -70,7 +70,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-xs">
               <li><a href="/about" onClick={(e) => navigate('/about', e)} className="hover:text-white transition-colors">About Us</a></li>
               <li><a href="/blog" onClick={(e) => navigate('/blog', e)} className="hover:text-white transition-colors">Blog</a></li>
-              <li><a href="/careers" onClick={(e) => navigate('/careers', e)} className="hover:text-white transition-colors">Careers <span className="text-[10px] px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-semibold">We're hiring</span></a></li>
+              <li><a href="/careers" onClick={(e) => navigate('/careers', e)} className="hover:text-white transition-colors">Careers</a></li>
               <li><a href="/login" onClick={(e) => navigate('/login', e)} className="hover:text-white transition-colors">Client Portal</a></li>
             </ul>
           </div>

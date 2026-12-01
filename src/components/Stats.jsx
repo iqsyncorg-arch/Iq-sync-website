@@ -2,10 +2,10 @@ import React from 'react';
 
 export default function Stats() {
   const stats = [
-    { label: "Series B Funding", value: "$20M", subtext: "Backed by Top VCs" },
-    { label: "Dev Output Boost", value: "10x", subtext: "Measured in Pull Requests" },
-    { label: "Context Accuracy", value: "99.9%", subtext: "Zero Hallucination Pipeline" },
-    { label: "Active Engineers", value: "50K+", subtext: "Across 1,200+ Org Workspaces" }
+    { label: "Core Digital Services", value: "8+", subtext: "Web, Mobile, AI & Cloud" },
+    { label: "AI & SaaS Platforms", value: "3", subtext: "Edu ERP, Carely AI & Dentora AI" },
+    { label: "System Uptime", value: "99.9%", subtext: "Secure Cloud Infrastructure" },
+    { label: "Dedicated Support", value: "24/7", subtext: "End-to-End Client Assistance" }
   ];
 
   return (
